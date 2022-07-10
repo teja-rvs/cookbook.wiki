@@ -30,3 +30,7 @@ Recipe consists of
 5. Time estimate
 6. Serving suggestions
 7. Picture of dish
+
+### Class Diagram
+[CookBook Class Diagram.pdf](https://github.com/teja-rvs/cookbook/files/9078625/CookBook.Class.Diagram.pdf)
+
